@@ -16,6 +16,10 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+- **fancy-fines** — Fancy Fines Boutique website. Premium multi-page boutique site (Home, About, Styles, Services, Contact) built with React + Vite, wouter, framer-motion, and Tailwind. Images live in `artifacts/fancy-fines/src/assets/` and can be swapped freely (see that folder's README). Hosted at `/`.
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

@@ -1,0 +1,175 @@
+uploads = []
+
+[[generated]]
+id = "owYjzc1EU1nYD287P0fxk"
+uri = "file://src/assets/hero.png"
+type = "image"
+title = "Boutique elegant hero image"
+
+[[generated]]
+id = "ZW6v00p-PHgfxhI77oAqk"
+uri = "file://src/assets/style-designer-suits.png"
+type = "image"
+title = "Designer suit detail"
+
+[[generated]]
+id = "a7oqbrqr7gNU5bGp9Wteb"
+uri = "file://src/assets/style-custom-stitching.png"
+type = "image"
+title = "Custom stitching atelier"
+
+[[generated]]
+id = "V6UShkuvTzQWJ4nu0aPSB"
+uri = "file://src/assets/style-bridal.png"
+type = "image"
+title = "Bridal lehenga details"
+
+[[generated]]
+id = "W_MqmS7zgqu879arR_91A"
+uri = "file://src/assets/style-party-wear.png"
+type = "image"
+title = "Party wear gown"
+
+[[generated]]
+id = "_mEUs2JvIJ8xxhkTRF0sG"
+uri = "file://src/assets/style-blouses.png"
+type = "image"
+title = "Embroidered blouse"
+
+[[generated]]
+id = "mnAVwCsBKS77ZzVCdVoho"
+uri = "file://src/assets/style-dresses.png"
+type = "image"
+title = "Elegant dress"
+
+[[generated]]
+id = "z-I7DKutapHvVVVuBDA6p"
+uri = "file://src/assets/style-ethnic.png"
+type = "image"
+title = "Ethnic wear collection"
+
+[[generated]]
+id = "kW8zx3eZ9P9Ms--0viFmR"
+uri = "file://src/assets/style-western.png"
+type = "image"
+title = "Western wear outfits"
+
+[[generated]]
+id = "xzFbDK42VqsKxNTm9ey2H"
+uri = "file://src/assets/style-alterations.png"
+type = "image"
+title = "Alterations measuring tape"
+
+[[outputs]]
+id = "Gl-MgWfE70MFy1LQKVPRV"
+uri = "file://src/assets/gallery-1.png"
+type = "image"
+title = "close-up of a vintage gold mirror in a luxury boutique"
+
+[[outputs]]
+id = "baQwotGjadtP-4-gT479L"
+uri = "file://src/assets/gallery-2.png"
+type = "image"
+title = "flowing cream and beige silk fabric texture"
+
+[[outputs]]
+id = "mRKUZW7ZM9OwLXM0VabS5"
+uri = "file://src/assets/gallery-3.png"
+type = "image"
+title = "elegant traditional gold jewelry on velvet"
+
+[[outputs]]
+id = "QkDLN2MgffbtUfcvxIBnA"
+uri = "file://src/assets/gallery-4.png"
+type = "image"
+title = "tailoring shears and fabric swatches on a table"
+
+[[outputs]]
+id = "zeXAaHGpsAdq7A0Drvnv6"
+uri = "file://src/assets/testimonial-bg.png"
+type = "image"
+title = "soft blush pink and cream background blur"
+
+[[outputs]]
+id = "ztrv9N_HJy1EhxGYx3JwZ"
+uri = "file://attached_assets/stock_images/gallery-1.jpg"
+type = "image"
+title = "close up of intricate gold embroidery on pink silk fabric Indian sari"
+
+[[outputs]]
+id = "hDLm-cSJR2jceIOi5muNh"
+uri = "file://attached_assets/stock_images/gallery-2.jpg"
+type = "image"
+title = "elegant pastel ethnic dresses hanging on a rack in a chic boutique"
+
+[[outputs]]
+id = "pQ7MRUi7d7WbCR_YiZTqi"
+uri = "file://attached_assets/stock_images/gallery-3.jpg"
+type = "image"
+title = "flat lay of fabric swatches sewing scissors thread spools on marble"
+
+[[outputs]]
+id = "RL6miEkm-JQZYKOZ_GHqa"
+uri = "file://attached_assets/stock_images/gallery-4.jpg"
+type = "image"
+title = "mannequin wearing flowing cream chiffon dress in sunlit boutique window"
+
+[[outputs]]
+id = "4Lqcfks_kyCUl4ixPRYa7"
+uri = "file://attached_assets/stock_images/style-bridal.jpg"
+type = "image"
+title = "stunning Indian bridal lehenga in maroon and gold embroidery"
+
+[[outputs]]
+id = "1VX7ZTpNuDXoYPm-jOSzt"
+uri = "file://attached_assets/stock_images/style-ethnic.jpg"
+type = "image"
+title = "traditional Indian ethnic salwar suit dupatta pastel pink boutique"
+
+[[outputs]]
+id = "YRX0fYlAy3okaFP_x54S1"
+uri = "file://attached_assets/stock_images/style-western.jpg"
+type = "image"
+title = "stylish modern western women dress chic blazer in boutique"
+
+[[outputs]]
+id = "9Pc6kuwT-n4v7plhpUUiu"
+uri = "file://attached_assets/stock_images/style-custom-stitching.jpg"
+type = "image"
+title = "tailor hands measuring tape chalk fabric sewing atelier"
+
+[[outputs]]
+id = "wWkGKDua-GpPizLq-oZGm"
+uri = "file://attached_assets/stock_images/style-designer-suits.jpg"
+type = "image"
+title = "designer Indian salwar suit with gold embroidery hanging in boutique"
+
+[[outputs]]
+id = "I7kmuac8i2y289wueiDXc"
+uri = "file://attached_assets/stock_images/style-blouses.jpg"
+type = "image"
+title = "elegant women saree blouses pastel embroidery hanging on hangers"
+
+[[outputs]]
+id = "OYeuzoWyj8yJfbFRm-v3P"
+uri = "file://attached_assets/stock_images/style-dresses.jpg"
+type = "image"
+title = "elegant flowing cream beige women dresses on mannequins boutique"
+
+[[outputs]]
+id = "HAfbP-mtF9gOgtpa_BRWH"
+uri = "file://attached_assets/stock_images/style-party-wear.jpg"
+type = "image"
+title = "glamorous champagne gold sequin party gown elegant boutique"
+
+[[outputs]]
+id = "vtj6TRjF-8Wq-rPB-tFXW"
+uri = "file://attached_assets/stock_images/style-alterations.jpg"
+type = "image"
+title = "tailor sewing machine fabric pins boutique workspace warm lighting"
+
+[[outputs]]
+id = "BFcSUFiFZXtJir7e__Nsm"
+uri = "file://attached_assets/stock_images/hero.jpg"
+type = "image"
+title = "elegant Indian woman in traditional outfit boutique fashion"

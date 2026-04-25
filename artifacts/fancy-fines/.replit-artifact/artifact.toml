@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Fancy Fines Boutique"
+version = "1.0.0"
+id = "artifacts/fancy-fines"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25690
+
+[services.development]
+run = "pnpm --filter @workspace/fancy-fines run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/fancy-fines", "run", "build" ]
+publicDir = "artifacts/fancy-fines/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25690"
+BASE_PATH = "/"
