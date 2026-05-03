@@ -23,7 +23,7 @@ export function Footer() {
               <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors duration-300">
                 <PinIcon size={18} />
               </a>
-              <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors duration-300">
+              <a href="https://wa.me/+919896961012" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors duration-300">
                 <MessageCircle size={18} />
               </a>
             </div>
@@ -53,9 +53,9 @@ export function Footer() {
           <div>
             <h3 className="font-serif text-lg mb-4 text-white">Contact Us</h3>
             <address className="not-italic text-muted/80 space-y-3 font-light">
-              <p>123 Fashion Avenue<br />Style District, NY 10001</p>
+              <p>Shop No.-11 , Sector-3 (Pocket- B Market)<br />Rohtak, Haryana</p>
               <p className="pt-2">
-                <a href="tel:+11234567890" className="hover:text-white transition-colors">+1 (123) 456-7890</a>
+                <a href="tel:+919896961012" className="hover:text-white transition-colors">+91 9896961012</a>
               </p>
               <p>
                 <a href="mailto:hello@fancyfines.com" className="hover:text-white transition-colors">hello@fancyfines.com</a>
